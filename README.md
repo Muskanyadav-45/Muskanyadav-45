@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Muskan Yadav 👋
 
-<!--
-**Muskanyadav-45/Muskanyadav-45** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year B.Tech CSE (AI & ML) student at RR Group of Institutions, Lucknow (2027). I build AI/ML and Generative AI applications with Python.
 
-Here are some ideas to get you started:
+## What I work with
+Python · Machine Learning · Generative AI / LLMs · RAG · LangChain · FastAPI · Streamlit · SQL · Docker · Java
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+- **HireLens** — AI resume and job-description analyzer (Streamlit + Gemini API)
+- **MediNexa** — healthcare management system in Java
+- **RescueRank** — smart deadline scheduling with Greedy + Priority Queue
+- **CartIQ** — ML analysis of shopping data
+
+## Experience
+AI & ML Intern at Digicoder Technologies (June–July 2026) — data preprocessing, EDA and model evaluation with Pandas, NumPy and Scikit-learn.
+
+🏆 1st Prize, AI Domain, Chakrayuh 1.0 Hackathon (TextNexa)
+
+📍 Lucknow, India · Open to AI/ML intern and fresher roles · Can join immediately
+🔗 LinkedIn: https://www.linkedin.com/in/muskan-yadav-04731832b/
